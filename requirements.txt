@@ -1,0 +1,7 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+requests>=2.31,<3
+pymongo>=4.6,<5
+pyspark>=4.0,<4.1
+plotly>=5.20,<7
+scikit-learn>=1.4,<2

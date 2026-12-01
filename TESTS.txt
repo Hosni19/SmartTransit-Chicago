@@ -1,0 +1,1 @@
+Contrôles locaux : syntaxe notebook, schémas STAR/CTA sur fixtures construites, nettoyage Pandas et deux modèles exécutés. Aucun résultat de fixture n’est livré comme résultat réel. Non testés ici : téléchargement distant (réseau indisponible), Spark et Atlas.

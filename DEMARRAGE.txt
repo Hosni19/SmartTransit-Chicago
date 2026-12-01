@@ -1,0 +1,6 @@
+1. Importer SmartTransit_V2_Colab.ipynb dans Google Colab.
+2. Activer le secret MONGODB_URI pour ce notebook.
+3. Exécution > Tout exécuter.
+4. Lire SOURCE EFFECTIVE. Si CTA Chicago, présenter Chicago et non Rennes.
+5. Compass : actualiser, ouvrir smarttransit_v2.
+6. Télécharger les résultats, faire les captures et mettre à jour le PowerPoint.
