@@ -1,0 +1,32 @@
+name: SmartTransit - Rapport automatique
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 1 * *'
+permissions:
+  contents: read
+concurrency:
+  group: smarttransit-report
+  cancel-in-progress: false
+jobs:
+  rapport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer les dépendances
+        run: pip install pymongo matplotlib
+      - name: Vérifier MongoDB et générer les graphiques
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+        run: python automatisation.py
+      - name: Conserver le rapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-smarttransit
+          path: rapport_auto/
+          if-no-files-found: warn
